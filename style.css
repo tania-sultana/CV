@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: white;
+    font-family: "Roboto", sans-serif;
+}
+.container{
+    background-color: #daf0ff;
+    width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+h1, h2, h3, h4, h5, h6{
+    color: #004477;
+}
+
+
+.image-profile{
+    width: 100px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid white;
+    float: left;
+    
+}
+.heading{
+    float: left;
+    padding: 30px;
+     word-spacing: 1px;
+}
+.contact {
+    float: right;
+    padding: 30px;
+     word-spacing: 1px;
+}
+ul{
+    list-style-type: none;
+}
+
+
+.contact a{
+    text-decoration: none;
+    color: #004477;
+    font-weight: bold;
+     word-spacing: 1px;
+}
+.contact a:hover{
+    color: #179fa6;
+    text-decoration: underline;
+}
+.clear-div{
+    clear: both;
+}
+hr{
+   border: 2px solid #004477;
+   width: 100%;
+   margin: 20px auto;
+}
+
+
+.left{
+    float: left;
+    width: 30%;
+     word-spacing: 1px;
+}
+.right{
+    float: right;
+    width: 70%;
+    
+    
+}
+.right ul li{
+     color: #004477;
+      word-spacing: 1px;
+}
+.right ul li span{
+     font-weight: bold;
+      word-spacing: 1px;
+}
+.common-hr{
+    border: 1px solid #004477;
+    border-bottom: none;
+}
+
+
+
+.work-left{
+    float: left;
+    width: 30%;
+     word-spacing: 1px;
+}
+.work-right{
+    float: right;
+    width: 70%;
+    word-spacing: 1px;
+}
+.work-right p{
+     color: #004477;
+      word-spacing: 1px;
+}
+
+
+.skill-left{
+    float: left;
+    width: 30%;
+     word-spacing: 1px;
+}
+.skill-right{
+    float: right;
+    width: 70%;
+    color: #004477;
+    word-spacing: 1px;  
+}
+.skill-right span{
+    font-weight: bold;
+     word-spacing: 1px;
+}
+.edu-left{
+    float: left;
+    width: 30%;
+     word-spacing: 1px;
+}
+.edu-right{
+    float: right;
+    width: 70%;
+    color: #004477;
+    word-spacing: 1px;  
+}
+.project-left{
+    float: left;
+    width: 30%;
+     word-spacing: 1px;
+}
+.project-right{
+    float: right;
+    width: 70%;
+    color: #004477;
+    word-spacing: 1px;  
+}
+.p-description{
+    padding-bottom: 10px;
+}
+
+.ref-left{
+    float: left;
+    width: 30%;
+     word-spacing: 1px;
+}
+.ref-right{
+    float: right;
+    width: 70%;
+    word-spacing: 1px;
+}
+.ref-right span{
+    color: #004477;
+    word-spacing: 1px;
+}
+.ref-right p{
+     color: #004477;
+      word-spacing: 1px;
+}
